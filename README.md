@@ -90,15 +90,3 @@ Este projeto foi criado como parte do processo de aprendizado em C#, focado em *
 Ele serve como uma base para exercícios mais avançados envolvendo coleções, listas e estruturação de código.
 
 ---
-
-## 🚀 Evoluções futuras (opcional)
-
-- Adicionar repetição completa do programa  
-- Permitir cálculo com números quebrados  
-- Criar menu com opções  
-- Transformar em uma classe separada  
-- Criar versão com métodos reutilizáveis  
-
----
-
-✨ **Continue praticando! Projetinhos como esse constroem lógica real de programador.**
